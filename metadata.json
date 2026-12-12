@@ -1,0 +1,6 @@
+{
+  "name": "JEEVSETU – Connecting Lives. Guiding Safety.",
+  "description": "India-wide Citizen Disaster Management Portal for emergency 112 calling, live GPS safe-route finding to relief shelters, verified road hazard maps, road problem reporting, and SOS requests.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
